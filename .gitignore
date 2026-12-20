@@ -1,0 +1,9 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env*
+.bitworld-token
+.bitworld-server.log
+.bitworld-ui.json
+.bitworld-ui.json.tmp
